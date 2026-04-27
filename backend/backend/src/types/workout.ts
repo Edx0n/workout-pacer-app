@@ -1,0 +1,1 @@
+export interface ExerciseLog { id: string; name: string; sets: number; reps: number; weightKg: number; date: string; }
